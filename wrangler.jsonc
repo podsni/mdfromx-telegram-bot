@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "mdfromx-telegram-bot",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-27",
+  "account_id": "7f839685cfc0992f5190b1f1aeaf03e2",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true
+  },
+  "secrets": {
+    "required": ["TELEGRAM_BOT_TOKEN", "TELEGRAM_WEBHOOK_SECRET"]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "mdfromx-telegram-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bot Telegram untuk mengekstrak postingan, profil, dan pencarian X (Twitter) menjadi Markdown lewat x.md / mdfromx.com",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js",
+    "extract": "node src/extract-cli.js",
+    "deploy": "wrangler deploy",
+    "dev:worker": "wrangler dev"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "grammy": "^1.38.3"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.0"
+  }
+}
